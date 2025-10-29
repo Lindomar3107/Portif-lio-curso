@@ -52,7 +52,7 @@ body {
   color: var(--cor-secundária);
   font-size: 20px;
   font-weight: 600;
-  margin: 20px auto;
+  margin: 15px auto;
   padding: 10px 20px;
   margin-left: 9%;
 }
@@ -68,6 +68,7 @@ body {
   line-height: 1.6;
   margin: 80px 8%;
   gap: 20px;
+  
 }
 
 .Titulo-sobrere-mim {
@@ -78,30 +79,33 @@ body {
   color: var(--cor-secundária);
   padding: 3% 10%;
   gap: 40px;
+  
 }
 
 .Texto-sobre-mim {
   display: flex;
   flex-direction: column;
   color: var(--cor-secundária);
-  max-width: 500px;
+  max-width: 560px;
   gap: 40px;
   margin-top: 40px;
+  
 }
 
 .paragrafo-sobre-min {
   margin-top: 20px;
-  font-size: 18px;
+  font-size: 20px;
   line-height: 30px;
   font-family: 'Montserrat', sans-serif;
 }
 
 .fonte-paragrafo {
   font-family: 'Krona One', sans-serif;
-  font-size: 27px;
+  font-size: 35px;
   text-align: left;
   line-height: 40px;
   font-weight: 400;
+  font-weight: 700;
 }
 
 /* ---------- REDES SOCIAIS ---------- */
@@ -113,13 +117,14 @@ body {
   color: var(--cor-secundária);
   font-size: 20px;
   margin-top: 15px;
+  
 }
 
 .Contato {
   text-align: center;
-  min-width: 160px;
+  min-width: 250px;
   height: 60px;
-  font-size: 20px;
+  font-size: 22px;
   text-decoration: none;
   border-radius: 10px;
   cursor: pointer;
@@ -129,6 +134,8 @@ body {
   padding: 15px;
   border: none;
   transition: background-color 0.3s ease;
+  font-weight: 700;
+ 
 }
 
 .Contato:hover {
@@ -139,18 +146,26 @@ body {
 .foto-perfil {
   display: flex;
   justify-content: right;
-  width: 100%;
+  margin-right: 110%;
+  margin-top: 55%;
+  width: 80%;
   height: auto;
   object-fit: cover;
   border-radius: 10px;
   border: var(--cor-primária) 2px solid;
+  transition: transform 0.8s ease, box-shadow 0.8s ease;
+}
+
+.foto-perfil:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
 }
 
 .ajuste-imagem {
   position: relative;
   width: 460px;
   height: auto;
-  margin: 80px auto;
+  margin: 100px auto;
   display: flex;
   justify-content: center;
 }
@@ -168,6 +183,7 @@ body {
   font-size: 20px;
   width: 100%;
   height: auto;
+  margin-top: 3%;
 }
 
 /* ---------- RESPONSIVIDADE ---------- */
@@ -189,6 +205,7 @@ body {
   .ajuste-imagem {
     width: 80%;
     margin: 40px auto;
+    display: block; /* garante centralização horizontal */
   }
 
   .Texto-sobre-mim {
@@ -204,9 +221,9 @@ body {
   }
 
   .menu-navegação {
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
-    gap: 15px;
+    gap: 40px;
   }
 
   .Alinhar-texto {
@@ -236,6 +253,8 @@ body {
   .ajuste-imagem {
     width: 90%;
     height: auto;
+    display: block;
+    margin: 0 auto; /* centraliza horizontalmente */
   }
 
   .footer {
@@ -251,7 +270,7 @@ body {
   }
 
   .menu-navegação {
-    gap: 10px;
+    gap: 50px;
   }
 
   .Alinhar-texto {
@@ -269,4 +288,12 @@ body {
     height: auto;
     padding: 12px;
   }
+
+  .ajuste-imagem {
+    width: 100%;
+    max-width: 350px; /* opcional, limita tamanho em telas muito pequenas */
+    display: block;
+    margin: 0 auto; /* mantém centralização */
+  }
 }
+
